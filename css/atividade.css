@@ -1,0 +1,201 @@
+/* CSS RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif; 
+}
+
+body {
+    background-color: #b8d4e8;
+    color: #333;
+}
+
+/* Header e Navegação */
+header {
+    padding: 20px 5%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #007c89; /* Muda ao passar o mouse */
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.logo img {
+    height: 40px;
+}
+
+.nav-compras {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* BOTÕES */
+.btn-outline {
+    text-decoration: none;
+    color: #333;
+    border: 1px solid #333;
+    padding: 10px 20px;
+}
+
+.btn-primary {
+    text-decoration: none;
+    background-color: #007c89; 
+    color: white;
+    padding: 12px 25px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    background-color: #091f22;
+    cursor: pointer; /* Garante que a "mãozinha" apareça */
+    transition: 0.3s; 
+}
+
+/* Seção destaque */
+.destaque {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 10%;
+    gap: 50px;
+}
+
+.texto-destaque {
+    max-width: 500px;
+}
+
+.texto-destaque h1 {
+    font-size: 3rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    color: #241c15;
+    font-family: Georgia, serif; /* Para o estilo clássico do título */
+}
+
+.texto-destaque p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.imagem-destaque {
+    position: relative; /* Define que as imagens internas vão se mover em relação a esta div */
+    width: 600px;
+    height: 450px;
+}
+
+.cor-fundo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 90%;
+    height: 80%;
+    background-color: #fbd9c3; 
+    border: 2px solid #333;
+    border-radius: 10px;
+    padding: 15px;
+    z-index: 1; /* Fica no fundo */
+}
+
+.img-produto {
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    width: 40%;
+    z-index: 2; /* Fica acima do bloco laranja */
+}
+
+.card-carrinho {
+    position: absolute;
+    bottom: -20px;
+    right: 0;
+    width: 280px; /* Ajuste o tamanho conforme sua necessidade */
+    background-color: white;
+    border: 2px solid #333;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    z-index: 3;
+    box-shadow: 8px 8px 0px #241c15; /* A sombra sólida */
+}
+
+.card-header p {
+    font-family: Georgia, serif;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.card-content {
+    flex-grow: 1; /* O meio do card ocupa o espaço disponível */
+    margin-bottom: 15px;
+}
+
+.card-content img {
+    width: 100%; /* Ajusta a imagem interna ao card */
+}
+
+/* O Botão de Checkout */
+.btn-checkout {
+    width: 70%;
+    display: block;
+    margin: 0 auto;
+    background-color: #007c89;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-checkout:hover {
+    background-color: #091f22;
+}
+
+/* Estilos extras para o quadro em destaque */
+.pontinhos { 
+    width: 30px; 
+    position: absolute; 
+    top: 10px; 
+    left: 10px; 
+}
+.carrinho-icon { 
+    width: 25px; 
+    position: absolute; 
+    top: 10px; 
+    right: 10px; }
+
+.titulo-spa { 
+    text-align: center; 
+    font-weight: bold; 
+    color: #FB7155; 
+    margin-top: 10px;
+    font-size: 25px;
+}
